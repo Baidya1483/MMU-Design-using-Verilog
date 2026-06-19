@@ -1,0 +1,4 @@
+# Core Logic Simulation & Synthesis Engine Environment
+iverilog==12.0          # Icarus Verilog Compiler & Simulator Engine
+gtkwave==3.3.115        # GTKWave Electronic Timing Trace Viewer
+yosys==0.36             # Yosys Open RTL Synthesis Engine Suite

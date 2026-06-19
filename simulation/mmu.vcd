@@ -1,0 +1,615 @@
+$date
+	Fri Jun 19 14:33:35 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module mmu_tb $end
+$var wire 1 ! rsp_xfault $end
+$var wire 1 " rsp_valid $end
+$var wire 32 # rsp_pa [31:0] $end
+$var wire 1 $ rsp_fault $end
+$var wire 1 % mem_req $end
+$var wire 1 & mem_rdy $end
+$var wire 32 ' mem_rdata [31:0] $end
+$var wire 1 ( mem_err $end
+$var wire 32 ) mem_addr [31:0] $end
+$var parameter 32 * PAW $end
+$var parameter 32 + VAW $end
+$var reg 1 , clk $end
+$var reg 8 - csr_asid [7:0] $end
+$var reg 1 . en $end
+$var reg 2 / req_acc [1:0] $end
+$var reg 1 0 req_priv $end
+$var reg 32 1 req_va [31:0] $end
+$var reg 1 2 req_valid $end
+$var reg 1 3 rst_n $end
+$var reg 20 4 satp_base_ppn [19:0] $end
+$var reg 1 5 translate_en $end
+$scope module DUT $end
+$var wire 1 , clk $end
+$var wire 8 6 csr_asid [7:0] $end
+$var wire 1 . en $end
+$var wire 2 7 req_acc [1:0] $end
+$var wire 1 0 req_priv $end
+$var wire 32 8 req_va [31:0] $end
+$var wire 1 2 req_valid $end
+$var wire 1 3 rst_n $end
+$var wire 20 9 satp_base_ppn [19:0] $end
+$var wire 1 5 translate_en $end
+$var wire 1 : xf $end
+$var wire 20 ; vpn [19:0] $end
+$var wire 20 < tlb_ppn [19:0] $end
+$var wire 1 = tlb_hit $end
+$var wire 1 > ptw_rf_x $end
+$var wire 1 ? ptw_rf_w $end
+$var wire 20 @ ptw_rf_vpn [19:0] $end
+$var wire 1 A ptw_rf_valid $end
+$var wire 1 B ptw_rf_v $end
+$var wire 1 C ptw_rf_u $end
+$var wire 1 D ptw_rf_r $end
+$var wire 20 E ptw_rf_ppn [19:0] $end
+$var wire 8 F ptw_rf_asid [7:0] $end
+$var wire 1 G ptw_bus_fault $end
+$var wire 1 H pf $end
+$var wire 1 I pX $end
+$var wire 1 J pW $end
+$var wire 1 K pV $end
+$var wire 1 L pU $end
+$var wire 1 M pR $end
+$var wire 12 N off [11:0] $end
+$var wire 1 % mem_req $end
+$var wire 1 & mem_rdy $end
+$var wire 32 O mem_rdata [31:0] $end
+$var wire 1 ( mem_err $end
+$var wire 32 P mem_addr [31:0] $end
+$var wire 1 Q allow $end
+$var wire 1 R acc_st $end
+$var wire 1 S acc_ld $end
+$var wire 1 T acc_if $end
+$var parameter 32 U ASIDW $end
+$var parameter 32 V PAW $end
+$var parameter 32 W SETS $end
+$var parameter 2 X S_HIT $end
+$var parameter 2 Y S_IDLE $end
+$var parameter 2 Z S_MISS $end
+$var parameter 2 [ S_WAITRF $end
+$var parameter 32 \ VAW $end
+$var parameter 32 ] WAYS $end
+$var reg 1 ^ miss_req $end
+$var reg 2 _ next_state [1:0] $end
+$var reg 1 $ rsp_fault $end
+$var reg 32 ` rsp_pa [31:0] $end
+$var reg 1 " rsp_valid $end
+$var reg 1 ! rsp_xfault $end
+$var reg 2 a state [1:0] $end
+$scope module UPM $end
+$var wire 1 T acc_ifetch $end
+$var wire 1 S acc_load $end
+$var wire 1 R acc_store $end
+$var wire 1 Q allow $end
+$var wire 1 H pfault $end
+$var wire 1 0 priv $end
+$var wire 1 : xfault $end
+$var wire 1 b x_ok $end
+$var wire 1 c w_ok $end
+$var wire 1 d user_ok $end
+$var wire 1 e r_ok $end
+$var wire 1 I pX $end
+$var wire 1 J pW $end
+$var wire 1 K pV $end
+$var wire 1 L pU $end
+$var wire 1 M pR $end
+$upscope $end
+$scope module UPTW $end
+$var wire 1 , clk $end
+$var wire 1 . en $end
+$var wire 8 f miss_asid [7:0] $end
+$var wire 1 ^ miss_req $end
+$var wire 20 g miss_vpn [19:0] $end
+$var wire 1 3 rst_n $end
+$var wire 20 h satp_base_ppn [19:0] $end
+$var wire 32 i pte_addr [31:0] $end
+$var wire 1 & mem_rdy $end
+$var wire 32 j mem_rdata [31:0] $end
+$var wire 1 ( mem_err $end
+$var parameter 32 k PAW $end
+$var parameter 2 l S_IDLE $end
+$var parameter 2 m S_OUT $end
+$var parameter 2 n S_READ $end
+$var parameter 32 o VAW $end
+$var reg 1 G bus_fault $end
+$var reg 32 p mem_addr [31:0] $end
+$var reg 1 % mem_req $end
+$var reg 2 q next_state [1:0] $end
+$var reg 8 r rf_asid [7:0] $end
+$var reg 20 s rf_ppn [19:0] $end
+$var reg 1 D rf_r $end
+$var reg 1 C rf_u $end
+$var reg 1 B rf_v $end
+$var reg 1 A rf_valid $end
+$var reg 20 t rf_vpn [19:0] $end
+$var reg 1 ? rf_w $end
+$var reg 1 > rf_x $end
+$var reg 2 u state [1:0] $end
+$upscope $end
+$scope module UTLB $end
+$var wire 8 v asid [7:0] $end
+$var wire 1 , clk $end
+$var wire 1 . en $end
+$var wire 1 A refill $end
+$var wire 8 w rf_asid [7:0] $end
+$var wire 20 x rf_ppn [19:0] $end
+$var wire 1 D rf_r $end
+$var wire 1 C rf_u $end
+$var wire 1 B rf_v $end
+$var wire 20 y rf_vpn [19:0] $end
+$var wire 1 ? rf_w $end
+$var wire 1 > rf_x $end
+$var wire 1 3 rst_n $end
+$var wire 20 z vpn [19:0] $end
+$var wire 4 { idx [3:0] $end
+$var parameter 32 | ASIDW $end
+$var parameter 32 } IDXW $end
+$var parameter 32 ~ PAW $end
+$var parameter 32 !" SETS $end
+$var parameter 32 "" VAW $end
+$var parameter 32 #" WAYS $end
+$var reg 1 = hit $end
+$var reg 1 M perm_r $end
+$var reg 1 L perm_u $end
+$var reg 1 J perm_w $end
+$var reg 1 I perm_x $end
+$var reg 20 $" ppn [19:0] $end
+$var reg 1 K valid $end
+$var integer 32 %" w [31:0] $end
+$scope function plru_on_hit $end
+$var reg 3 &" current_state [2:0] $end
+$var integer 32 '" way_idx [31:0] $end
+$upscope $end
+$scope function plru_pick $end
+$var reg 3 (" current_state [2:0] $end
+$upscope $end
+$scope begin $unm_blk_7 $end
+$var integer 32 )" i [31:0] $end
+$var integer 32 *" j [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$scope module UMEM $end
+$var wire 32 +" addr [31:0] $end
+$var wire 1 , clk $end
+$var wire 1 % req $end
+$var parameter 32 ," DEPTH $end
+$var parameter 32 -" PAW $end
+$var reg 1 ( err $end
+$var reg 32 ." rdata [31:0] $end
+$var reg 1 & rdy $end
+$upscope $end
+$scope task write_pte $end
+$var reg 12 /" entry_idx [11:0] $end
+$var reg 32 0" pte_val [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100000 -"
+b1000000000000 ,"
+b100 #"
+b100000 ""
+b10000 !"
+b100000 ~
+b100 }
+b1000 |
+b100000 o
+b1 n
+b10 m
+b0 l
+b100000 k
+b100 ]
+b100000 \
+b11 [
+b10 Z
+b0 Y
+b1 X
+b10000 W
+b100000 V
+b1000 U
+b100000 +
+b100000 *
+$end
+#0
+$dumpvars
+bx 0"
+bx /"
+bx ."
+bx +"
+bx *"
+bx )"
+bx ("
+bx '"
+bx &"
+bx %"
+bx $"
+bx {
+bx z
+bx y
+bx x
+bx w
+bx v
+bx u
+bx t
+bx s
+bx r
+bx q
+bx p
+bx j
+bx i
+bx h
+bx g
+bx f
+xe
+xd
+xc
+xb
+bx a
+bx `
+bx _
+x^
+xT
+xS
+xR
+xQ
+bx P
+bx O
+bx N
+xM
+xL
+xK
+xJ
+xI
+xH
+xG
+bx F
+bx E
+xD
+xC
+xB
+xA
+bx @
+x?
+x>
+x=
+bx <
+bx ;
+x:
+bx 9
+bx 8
+bx 7
+bx 6
+15
+bx 4
+03
+x2
+bx 1
+x0
+bx /
+1.
+bx -
+0,
+bx )
+x(
+bx '
+x&
+x%
+x$
+bx #
+x"
+x!
+$end
+#5000
+0Q
+0:
+0H
+b100 %"
+0K
+0L
+0I
+0J
+0M
+b0 <
+b0 $"
+0=
+0^
+0!
+0$
+b0 #
+b0 `
+0"
+b0 _
+b0 q
+0G
+0A
+0%
+b0 u
+b0 a
+0(
+0&
+b100 *"
+b10000 )"
+1,
+#10000
+0,
+#15000
+b100 *"
+b10000 )"
+1,
+#20000
+0,
+#25000
+b100 *"
+b10000 )"
+1,
+#30000
+0,
+#35000
+b100 *"
+b10000 )"
+1,
+#40000
+0,
+#45000
+b100 *"
+b10000 )"
+1,
+#50000
+b10 {
+0d
+b10000000001001000 i
+b10010 ;
+b10010 g
+b10010 z
+b110100100 N
+1b
+0e
+1c
+b10 _
+b100 %"
+0,
+12
+b10010000110100100 1
+b10010000110100100 8
+0T
+1S
+0R
+b1 /
+b1 7
+00
+b10100010111110000000 0"
+b10010 /"
+b10001 -
+b10001 6
+b10001 f
+b10001 v
+b10000 4
+b10000 9
+b10000 h
+13
+#55000
+b1 q
+1^
+b10 a
+b11 _
+02
+1,
+#60000
+0,
+#65000
+0^
+b10000000001001000 )
+b10000000001001000 P
+b10000000001001000 p
+b10000000001001000 +"
+1%
+b1 u
+b11 a
+1,
+#70000
+0,
+#75000
+b10 q
+1&
+b10100010111110000000 '
+b10100010111110000000 O
+b10100010111110000000 j
+b10100010111110000000 ."
+1,
+#80000
+0,
+#85000
+1e
+0c
+b1010110000 N
+12
+0S
+1R
+b10 /
+b10 7
+b10010001010110000 1
+b10010001010110000 8
+b0 _
+b10100010001010110000 #
+b10100010001010110000 `
+1"
+b0 q
+1A
+1C
+1>
+1?
+1D
+1B
+b10100010 E
+b10100010 s
+b10100010 x
+b10001 F
+b10001 r
+b10001 w
+b10010 @
+b10010 t
+b10010 y
+0%
+b10 u
+1&
+1,
+#90000
+0,
+#95000
+b0 a
+0A
+b0 u
+0&
+b100 %"
+b100 {
+0b
+1c
+b10000000011010000 i
+b110100 ;
+b110100 g
+b110100 z
+b0 N
+b0 #
+b0 `
+0"
+b10 _
+b0 &"
+b0 '"
+b0 ("
+1T
+0R
+b0 /
+b0 7
+b110100000000000000 1
+b110100000000000000 8
+b1000100010111010000000 0"
+b110100 /"
+12
+1,
+#100000
+0,
+#105000
+b1 q
+1^
+b10 a
+b11 _
+02
+1,
+#110000
+0,
+#115000
+0^
+b11 a
+b10000000011010000 )
+b10000000011010000 P
+b10000000011010000 p
+b10000000011010000 +"
+1%
+b1 u
+1,
+#120000
+0,
+#125000
+b10 q
+1&
+b1000100010111010000000 '
+b1000100010111010000000 O
+b1000100010111010000000 j
+b1000100010111010000000 ."
+1,
+#130000
+0,
+#135000
+b100 %"
+b1011 {
+b1100111011111110101100 i
+b11001010111111101011 ;
+b11001010111111101011 g
+b11001010111111101011 z
+b101010111110 N
+b11001010111111101011101010111110 #
+b11001010111111101011101010111110 `
+12
+b11001010111111101011101010111110 1
+b11001010111111101011101010111110 8
+05
+b11 _
+0!
+1"
+b0 q
+1A
+0>
+b1000100010 E
+b1000100010 s
+b1000100010 x
+b110100 @
+b110100 t
+b110100 y
+0%
+b10 u
+1&
+1,
+#140000
+0,
+#145000
+b100 %"
+0A
+b0 u
+0&
+b0 #
+b0 `
+0"
+02
+1,
+#150000
+0,
+#155000
+1,
+#160000
+0,
+#165000
+1,
+#170000
+0,
+#175000
+1,
+#180000
+0,
+#185000
+1,
+#190000
+0,
+#195000
+1,
+#200000
+0,
+#205000
+1,
+#210000
+0,
+#215000
+1,
+#220000
+0,
+#225000
+1,
+#230000
+0,
+#235000
+1,
+#240000
+0,
+#245000
+1,
